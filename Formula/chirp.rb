@@ -3,9 +3,9 @@ class Chirp < Formula
   homepage "https://chirpmyradio.com/"
   # Cloudflare blocks the upstream builds on archive.chirpmyradio.com and master
   # is untagged, so pin a master commit versioned by its UTC commit date.
-  url "https://github.com/kk7ds/chirp/archive/f28d9202f98118af16706b3f1a8d89458da1fa1c.tar.gz"
-  version "20261127"
-  sha256 "0c291cad0f0b196e0a7ea3721f00757d2e79227afe2a0b4410fe59eee778a8c7"
+  url "https://github.com/kk7ds/chirp/archive/75918bed1447d3f55476fed48d708a5ebe465d5d.tar.gz"
+  version "20261130"
+  sha256 "043b3d7840ab4cdec995c83e558c3044a1bfa1de3a37ebb9216a191733f061e6"
   license "GPL-3.0-or-later"
 
   livecheck do
