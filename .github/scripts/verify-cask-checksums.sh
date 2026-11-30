@@ -209,6 +209,13 @@ then
        ! grep -E "curl: \([0-9]+\)" "${fetch_log}" | grep -vq "curl: (18)"
     then
       echo "::warning file=Casks/${token}.rb::${token}: download cut short by the server (curl: (18)); checksum not verified this run"
+    # picotech.com's Cloudflare has refused Homebrew's downloads with a 403
+    # since 28/11 (plain curl still gets through), so only that is a warning.
+    elif [[ "${token}" = "picoscope" ]] &&
+         grep -q "returned error: 403" "${fetch_log}" &&
+         ! grep -q "SHA-256 mismatch" "${fetch_log}"
+    then
+      echo "::warning file=Casks/${token}.rb::${token}: picotech.com refused the download (HTTP 403); checksum not verified this run"
     else
       echo "::error file=Casks/${token}.rb::${token}: brew fetch --all-platforms failed (download or sha256 mismatch; see log)"
       mismatch_log+="  FETCH FAILED  ${token}"$'\n'
