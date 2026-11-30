@@ -1,9 +1,9 @@
 cask "yaesu-web-control" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.5"
-  sha256 arm:   "291b245e0d10696f52c2b7312dbd0678f4df11721d53eee3a5f7eb1ed6db1135",
-         intel: "02de06cdefa6e40f96b270a53cd660dcaec0d87d8df7c7ae1c7d00609209c563"
+  version "2.5.6"
+  sha256 arm:   "ba3e43f347aac203823c393609ca2c2da1fb32a5e790435bcb6f7a3bb8581249",
+         intel: "4c75ee1b99851f5cca523b9888e43b2443c316f6ee30f0bbfb49de7a035c2783"
 
   url "https://github.com/mm5agm/Yaesu_Web_Control/releases/download/v#{version}/Yaesu_Web_Control_CAT_#{version}_macos-#{arch}.dmg"
   name "Yaesu Web Control"
