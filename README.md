@@ -136,7 +136,7 @@ ships.
 | [**qk4**](https://mikeg-dal.github.io/QK4/) | Remote control for the Elecraft K4 and KPA1500 over the network, with panadapter, waterfall and Opus audio — beta *(Apple Silicon)* |
 | [**sdc**](https://www.lw-sdc.com/) | Software Defined Connectors — CW/RTTY/PSK skimmers, rig sync, and audio routing for SDR software |
 | [**sdr-angel**](https://github.com/f4exb/sdrangel) | Software-defined radio with extensive device support |
-| [**sdrconnect**](https://www.sdrplay.com/) | SDR application for SDRplay receivers with spectrum analysis |
+| [**sdrconnect**](https://www.sdrplay.com/) | SDR application for SDRplay receivers with spectrum analysis *(Apple Silicon)* |
 | [**sdroxide**](https://sdroxide.com/) | SDR Oxide: SDR transceiver client for CAT, TCI, HPSDR, RTL-SDR, SoapySDR and SDRplay radios, with skimmers, digital modes and Winlink |
 | [**sdrplusplus**](https://github.com/AlexandreRouma/SDRPlusPlus) | Cross-platform open-source SDR receiver application (nightly build) |
 | [**sdrplusplus-brown**](https://github.com/sannysanoff/SDRPlusPlusBrown) | SDR++ fork with FT8/FT4 decoders, noise reduction, SSB TX, remote monitoring |
