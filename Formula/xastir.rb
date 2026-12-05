@@ -1,8 +1,8 @@
 class Xastir < Formula
   desc "APRS client with mapping and weather alert support"
   homepage "https://github.com/Xastir/Xastir"
-  url "https://github.com/Xastir/Xastir/archive/refs/tags/Release-2.2.4.tar.gz"
-  sha256 "cc521b8590bacc8d1f1f99a6596660c46174f7c809d6ecbbbf4b8dfa57a68419"
+  url "https://github.com/Xastir/Xastir/archive/refs/tags/Release-2.2.6.tar.gz"
+  sha256 "574085740ba6bb2fe6d8d5f6044b757c2a03f3b07d492fd03add54b1e05e16f2"
   license "GPL-2.0-or-later"
 
   livecheck do
