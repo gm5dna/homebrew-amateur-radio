@@ -1,9 +1,9 @@
 cask "sdroxide" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.7.4"
-  sha256 arm:   "58d3b1ca176883aeec7f5a05a3d519ac3ba119235c97c0a7a9d38b36be6ad9a5",
-         intel: "ab2c1dfcf9cbfbd4177e42d0bb44cc5ec0f21bbc40a6a3694adcc4e9712b9a21"
+  version "1.8.0"
+  sha256 arm:   "e8db58e71470606ea3324a15556ae496190c4d16d2b694efd22cbd9e81f6356a",
+         intel: "e1fd263aad011136a2a72cf3452b6b5529db26d1d200ac4e9ee79f490376a219"
 
   url "https://github.com/dividebysandwich/sdroxide/releases/download/v#{version}/sdroxide-v#{version}-macos-#{arch}.dmg"
   name "SDR Oxide"
