@@ -1,5 +1,5 @@
 cask "sdrconnect" do
-  version "1.0.11"
+  version "1.0.12"
   # The download link redirects to a SharePoint URL with an expiring token and
   # serves whichever build SDRplay last uploaded, so it cannot be pinned.
   sha256 :no_check
