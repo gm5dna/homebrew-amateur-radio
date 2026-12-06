@@ -1,9 +1,9 @@
 cask "onair" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "5.0"
-  sha256 arm:   "df48dccad186a5f15bddca1433859d407252c2c91e962c96c2e9d455df02e0df",
-         intel: "c3f882d74a45e1ea91cae650c965c90ed64036d8e17887840ec3b140b7b815dd"
+  version "5.1"
+  sha256 arm:   "415764ce96c540906530ed850da42eb664285ceaa2e16757da08df7d2d3ee440",
+         intel: "d794287b4b7f365a64695772fad2c15a083a8786d6d75775c23394cac09761cb"
 
   url "https://github.com/adswill/OnAir/releases/download/v#{version}/OnAir-#{version}-macos-#{arch}.dmg"
   name "OnAir"
