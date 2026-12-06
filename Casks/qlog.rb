@@ -1,8 +1,8 @@
 cask "qlog" do
-  version "0.54.2"
-  sha256 "0284ef93236fb6908d615b4bd1510dfe53a4da4a102cb06be9823c5d336f0780"
+  version "0.55.0"
+  sha256 "8e85f46413fb2d4a1a11854a8c9214f00fd0807e0b22cbb8773b3f74338bf1f4"
 
-  url "https://github.com/aa5sh/QLog/releases/download/v#{version}/QLog-#{version}.zip"
+  url "https://github.com/aa5sh/QLog/releases/download/v#{version}/QLog.v#{version}.macos13-arm64.dmg"
   name "QLog"
   desc "Amateur radio logbook with DX cluster, rig control, and online log integration"
   homepage "https://github.com/aa5sh/QLog"
@@ -14,7 +14,6 @@ cask "qlog" do
 
   depends_on arch: :arm64
   depends_on macos: :ventura
-  container nested: "QLog.v#{version}.macos13-arm64.dmg"
 
   app "qlog.app"
 
