@@ -1,7 +1,7 @@
 cask "deskhpsdr" do
   on_arm do
-    version "2.8.15,20261201,2f69d0c"
-    sha256 "01eed26fb732e04a1fc78c3be697399925d9d8cdc5f4c69ec232b041a15b07c0"
+    version "2.8.15,20261207,c6648d8"
+    sha256 "2595b22eac446f2e25023455a6169fcf732f60cbf775e376299ff26e7fa3adc7"
 
     url "https://github.com/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-arm64.zip"
 
