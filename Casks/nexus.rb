@@ -1,9 +1,9 @@
 cask "nexus" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.25.1"
-  sha256 arm:   "226af11831b6e8ce301d2a3209ee0626981443a34e8320542c7134771cd87fb8",
-         intel: "a0ec53616f20387c67447d8bb7c30669cc235a3d1078a383089ce80b3d369d74"
+  version "1.26.1"
+  sha256 arm:   "b2307b9c806b5b77571ea9ad9f3ed14f92a57c59e104cc7d0d0351edec9cc3c5",
+         intel: "05af30c879517fee43174db4d79d1865da870db0f01772693bb9712abf03a93e"
 
   url "https://github.com/kd9taw/Nexus/releases/download/v#{version}/Nexus_#{version}_#{arch}.dmg"
   name "Nexus"
