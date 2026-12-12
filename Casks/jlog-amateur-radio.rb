@@ -1,13 +1,13 @@
 cask "jlog-amateur-radio" do
-  version "6.15"
+  version "7.0"
 
   on_arm do
-    sha256 "a3b62e504f53fbbddbba7159a1fc54b7a90a1c7ec8ac37eae2809f297989c730"
+    sha256 "30ca28b6c10cbe5e9410c60e58d948bfe44e19d889ae2c3c6906d5888c430a35"
 
     url "https://jlog.org/v#{version.major_minor}/jLog-#{version}-M.dmg"
   end
   on_intel do
-    sha256 "5f73caa1e5a99a673f415beef471709049a7fe9ced649f3c284b8422cb72c049"
+    sha256 "213904002c9d6305e1365e7f3fec38c58e2f1a254b06906cc19deccede3cf136"
 
     url "https://jlog.org/v#{version.major_minor}/jLog-#{version}.dmg"
   end
