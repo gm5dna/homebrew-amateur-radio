@@ -28,7 +28,7 @@ cask "jlog-amateur-radio" do
   # ~/jLog is deliberately not zapped: it is jLog's home folder and holds the
   # log files.
   zap trash: [
-    "~/Library/Preferences/org.jlog.plist",
-    "~/Library/Saved Application State/org.jlog.savedState",
+    "~/Library/Preferences/org.jlog.jlog.plist",
+    "~/Library/Saved Application State/org.jlog.jlog.savedState",
   ]
 end
