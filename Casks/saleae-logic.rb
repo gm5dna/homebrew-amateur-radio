@@ -1,13 +1,13 @@
 cask "saleae-logic" do
-  version "2.4.50"
+  version "2.4.51"
 
   on_arm do
-    sha256 "0eb670770116f1cbf0a8321553811d0853e25e0ef55efa81a032e9c75220a75b"
+    sha256 "d20453b96567963a548440158106ce7ccf9e92c88edd7042b6bb9967dcf84c95"
 
     url "https://downloads2.saleae.com/logic2/Logic-#{version}-macos-arm64.zip"
   end
   on_intel do
-    sha256 "887421beb7d4a46f06137280c04f5691f7f17ecf83cf87c9d6efc531ecbc86e6"
+    sha256 "c93a77490a4b7c15d94a094f9d0a4fc8a8f88a201faffcfb18df2c36fd09d528"
 
     url "https://downloads2.saleae.com/logic2/Logic-#{version}-macos-x64.zip"
   end
