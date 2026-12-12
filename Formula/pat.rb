@@ -2,8 +2,8 @@ class Pat < Formula
   desc "Cross-platform Winlink client for amateur radio"
   homepage "https://github.com/la5nta/pat"
   url "https://github.com/la5nta/pat.git",
-      tag:      "v1.0.1",
-      revision: "2ad31e8fc1f1748ac1b00cac9d88da54e3e0efe2"
+      tag:      "v1.1.0",
+      revision: "83966f5d19f38f71440b499b8bf8c5fb9c9a73bb"
   license "MIT"
   head "https://github.com/la5nta/pat.git", branch: "develop"
 
