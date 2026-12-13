@@ -1,7 +1,7 @@
 cask "deskhpsdr" do
   on_arm do
-    version "2.8.15,20261207,c6648d8"
-    sha256 "2595b22eac446f2e25023455a6169fcf732f60cbf775e376299ff26e7fa3adc7"
+    version "2.8.16,20261213,9dc01f6"
+    sha256 "5f5da868df3172df628b83303944d5ab0ce570e5677e00e90317ee08fc144bc6"
 
     url "https://github.com/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-arm64.zip"
 
@@ -9,8 +9,8 @@ cask "deskhpsdr" do
     depends_on macos: :tahoe
   end
   on_intel do
-    version "2.8.15,20261201,2f69d0c"
-    sha256 "d0d057d84322f6dea3b18322ebd787bc7385a8f1ede3c4897a8fd60c6648b91f"
+    version "2.8.16,20261213,9dc01f6"
+    sha256 "b759de5d3c07dcdf404d240af1c103ad1622473fbbfe1162af30b1a87e5b01c5"
 
     url "https://github.com/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-x86_64.zip"
 
