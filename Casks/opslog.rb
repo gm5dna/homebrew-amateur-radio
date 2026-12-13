@@ -1,6 +1,6 @@
 cask "opslog" do
-  version "0.51.82"
-  sha256 "eadc2214461ad43ee655fa564f64678229fe4475afaaf42df1a4e9d621bb026e"
+  version "0.51.84"
+  sha256 "2e2bb02f9fad0d5ae9d12fa013f8ed0f43c035898e9bbc8c93cb94611295fbfc"
 
   url "https://github.com/GregTroar/OpsLog/releases/download/v#{version}/OpsLog-macos.zip"
   name "OpsLog"
