@@ -76,7 +76,6 @@ Everything else runs natively on both.
 | [**nexus**](https://hamradiotools.io/) | All-mode station app with a needed-DX board, FT8/FT4/CW/RTTY/PSK, POTA/SOTA and an awards-tracking logbook (macOS 12+) |
 | [**open-sstv**](https://github.com/bucknova/Open-SSTV) | Open-source SSTV transceiver with rig control, QSO logbook, and image gallery — beta *(Apple Silicon)* |
 | [**qtsoundmodem**](https://github.com/gm5dna/qtsoundmodem-macos-port) | AX.25 packet-radio soundmodem — port of UZ7HO's QtSoundModem *(Apple Silicon)* |
-| [**rttytci**](https://github.com/dl1bz/rttyTCI) | RTTY transceiver app for SDRs using the TCI protocol |
 | [**sstv**](https://www.blackcatsystems.com/software/sstv.html) | Slow-scan television (SSTV) encoder and decoder *(Intel)* |
 | [**sstv-beta**](https://www.blackcatsystems.com/software/sstv.html) | Black Cat SSTV beta — universal build for Apple Silicon and Intel |
 | [**wsjtx**](https://wsjt.sourceforge.io/wsjtx.html) | Weak-signal digital communication using FT8, FT4, JT65, and WSPR modes |
