@@ -1,9 +1,9 @@
 cask "zeus-link" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.84"
-  sha256 arm:   "7579e6d23bc4325b6e4ec942be64c527ca7d9cbe266392cc4e641230267bb4e8",
-         intel: "9544085867d0bcbb7005a5d370d9eb0e6a6ff9a0130a320821fbbc28dd1a8aaf"
+  version "2.0.85"
+  sha256 arm:   "91c5de49d0dada71c7eaec861171cce2d6a17dc59f88b3be31758284210f42f6",
+         intel: "bcf86f6bbef58dbf92ac7fadf7bc7f915e647f88b39ecc6a5fcd0bbbcafc3b6a"
 
   url "https://downloads.zeussdr.com/versions/#{version}/zeus-link-#{version}-macos-#{arch}.dmg"
   name "Zeus Link"
