@@ -1,6 +1,6 @@
 cask "hermitsdr" do
-  version "2026.1212_002"
-  sha256 "b498c8cbdc8340601d098087920dcedbdcf125fb9e2b48caa9e894f84275e039"
+  version "2026.1213_001"
+  sha256 "7655c1e189b7cb077c0e7dd69a86836a342680ec692fd8b32b7f16054bab8d27"
 
   url "https://github.com/dzcassell/HermitSDR-releases/releases/download/v#{version}/HermitSDR-#{version}.dmg"
   name "HermitSDR"
