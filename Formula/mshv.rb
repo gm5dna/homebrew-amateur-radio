@@ -1,9 +1,9 @@
 class Mshv < Formula
   desc "Weak-signal and meteor-scatter digital modes (FT8, FT4, FT2, JT65, Q65)"
   homepage "https://github.com/vu2cpl/mshv-macos-port"
-  url "https://github.com/vu2cpl/mshv-macos-port/archive/refs/tags/v2.76.7-mac13.tar.gz"
-  version "2.76.7-mac13"
-  sha256 "2889d5a17a8f9cebf92a96de4ac1d68511e8149139b65924b2b33cf30638f447"
+  url "https://github.com/vu2cpl/mshv-macos-port/archive/refs/tags/v2.76.8-mac14.tar.gz"
+  version "2.76.8-mac14"
+  sha256 "62a1e37a23c9887fbfcad5f09d0b545205e9ff04e162d72282af297d20da5773"
   license "GPL-3.0-or-later"
   head "https://github.com/vu2cpl/mshv-macos-port.git", branch: "main"
 
