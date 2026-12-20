@@ -1,9 +1,9 @@
 cask "aethersdr" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "26.12.2"
-  sha256 arm:   "7c934eef55126d01f76f7e090c56f06491dba4856460a3b01c8ab75baff1a1cb",
-         intel: "4f2a5377183fdeb76a519986fae2cc7a157314f4689071294918162ff08fe483"
+  version "26.12.3"
+  sha256 arm:   "daf377a9dfc3a5eac558dce0898645fe062c72dee39340194ed8b7fe500c6fec",
+         intel: "96bdf3cdf7cf5ab0835f15a651d7d8a4ddabf94ab12decd3adfb1faf9e26e78d"
 
   url "https://github.com/aethersdr/AetherSDR/releases/download/v#{version}/AetherSDR-v#{version}-macOS-#{arch}.dmg"
   name "AetherSDR"
