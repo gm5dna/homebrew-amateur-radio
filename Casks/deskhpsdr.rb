@@ -1,30 +1,30 @@
 cask "deskhpsdr" do
   on_arm do
-    version "2.8.16,20261213,9dc01f6"
-    sha256 "5f5da868df3172df628b83303944d5ab0ce570e5677e00e90317ee08fc144bc6"
+    version "2.8.17,20261215,a2954a4"
+    sha256 "bb1ffd12b200384d6a8eecb83e31783faa7607de8778dbf463968088ee13e93f"
 
-    url "https://github.com/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-arm64.zip"
+    url "https://git.bzsax.de/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-arm64.zip"
 
     # The binary is `minos 26.0` although its plist still says 15.0.
     depends_on macos: :tahoe
   end
   on_intel do
-    version "2.8.16,20261213,9dc01f6"
-    sha256 "b759de5d3c07dcdf404d240af1c103ad1622473fbbfe1162af30b1a87e5b01c5"
+    version "2.8.17,20261215,a2954a4"
+    sha256 "691662a4c552de2b45d2ef7b8ed2bcadf60e0c8760979f2a114b8f21c02d6f7a"
 
-    url "https://github.com/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-x86_64.zip"
+    url "https://git.bzsax.de/dl1bz/deskhpsdr/releases/download/#{version.csv.first}/deskHPSDR-#{version.csv.first}-master-#{version.csv.third}-macos-x86_64.zip"
 
     depends_on macos: :sequoia
   end
 
   name "deskHPSDR"
   desc "Software-defined radio app for OpenHPSDR protocol 1 and 2 transceivers"
-  homepage "https://github.com/dl1bz/deskhpsdr"
+  homepage "https://git.bzsax.de/dl1bz/deskhpsdr"
 
   livecheck do
-    url :homepage
+    url "https://git.bzsax.de/api/v1/repos/dl1bz/deskhpsdr/releases/latest"
     regex(/^deskHPSDR[._-]v?(\d+(?:\.\d+)+)[._-]master[._-](\h+)[._-]macos[._-]arm64\.zip$/i)
-    strategy :github_latest do |json, regex|
+    strategy :json do |json, regex|
       json["assets"]&.filter_map do |asset|
         match = asset["name"]&.match(regex)
         next unless match
