@@ -1,6 +1,6 @@
 cask "scanastudio" do
-  version "6.0.35"
-  sha256 "21c8401cc5ebb1ceee5942d9c4962373c8060ea03dc2a4684ccba461bec31ec6"
+  version "6.0.36"
+  sha256 "09aa499ad50fd1b783e918bb3d8de2ba470d44c9110b51a33830f324d0b4a042"
 
   url "https://cdn.ikalogic.com/dist/scanastudio-6/ScanaStudio_#{version}_universal.dmg"
   name "ScanaStudio"
