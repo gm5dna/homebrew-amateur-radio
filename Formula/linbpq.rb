@@ -4,9 +4,9 @@ class Linbpq < Formula
   # Upstream has no tags or releases; pin to a specific commit. Bump the URL,
   # sha256 and version together when reviewing — the version is taken from
   # KVerstring in Versions.h.
-  url "https://github.com/g8bpq/linbpq/archive/228047d76f410e13a564fb00787516f69b96ff44.tar.gz"
-  version "6.0.26.1"
-  sha256 "96f7eb084ffcdfd6df9df52fa29a1217c11bffe412925c2a5c4454888fb885f7"
+  url "https://github.com/g8bpq/linbpq/archive/5d36d40828ec3a4f023cc467b0d9409c866f428d.tar.gz"
+  version "6.0.26.7"
+  sha256 "d90493671ee1c8219295d40ab26be4afe85fb02ae8e4e96ed969dcac818a1bc2"
   license :cannot_represent
 
   livecheck do
