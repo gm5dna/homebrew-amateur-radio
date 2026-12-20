@@ -1,6 +1,6 @@
 cask "ham-tools" do
-  version "1.67.0"
-  sha256 "ce8625adfb0d4196b37d70744257096fa90ba4378c90d04ea94c6c9f2e8dfb98"
+  version "1.68.0"
+  sha256 "b2d1b22423e454dab4a90421bd5efbc94e946185f4d97e06a846ae33f4d2c4bc"
 
   url "https://toolbox.funkwelt.net/app/dmg/HAM-Tools-#{version}.dmg"
   name "HAM-Tools"
