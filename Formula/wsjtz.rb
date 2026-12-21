@@ -2,8 +2,8 @@ class Wsjtz < Formula
   desc "Weak-signal digital communication software with automation features"
   homepage "https://github.com/sq9fve/wsjt-z"
   url "https://github.com/sq9fve/wsjt-z.git",
-      revision: "decedf3c80426881a090671e9426614b778fbbd3"
-  version "3.0.0-2.0.21"
+      revision: "250aadecd611a09c715adee6e84a4d23e6ad85e6"
+  version "3.0.0-2.0.23"
   license "GPL-3.0-or-later"
   head "https://github.com/sq9fve/wsjt-z.git", branch: "master"
 
