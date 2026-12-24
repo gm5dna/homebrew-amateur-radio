@@ -1,10 +1,10 @@
 cask "freedv-neo" do
-  version "2.0.7"
+  version "2.1"
   sha256 :no_check
 
   url "https://vk3tpm-150585202763-ap-southeast-2-an.s3-ap-southeast-2.amazonaws.com/FreeDVNeo/FreeDVNeo.zip"
   name "FreeDV Neo"
-  desc "Client for the FreeDV RADE V1 digital voice mode"
+  desc "Client for the FreeDV RADE digital voice modes"
   homepage "https://blog.marxy.org/p/freedv-neo.html"
 
   livecheck do
