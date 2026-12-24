@@ -1,6 +1,6 @@
 cask "htcommander" do
-  version "0.2.12"
-  sha256 "383a3af94ae97c2aabd1a8243c77eae29a0efaf8130094f6a7c3a60cda883669"
+  version "0.2.14"
+  sha256 "8bc1838d823b567522a1a7e7e3374926d7783afcb988aa3506ed4ddc401fe979"
 
   url "https://github.com/Ylianst/HTCommander/releases/download/v#{version}/htcommander-#{version}-macos.zip"
   name "HTCommander"
